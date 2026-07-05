@@ -16,7 +16,7 @@ Building Scalable Test Automation • Backend Engineering • AI-Powered Testing
 </p>
 ## 👨‍💻 About Me
 
-- 💼 Senior SDET Manager with 6+ years of experience in Quality Engineering.
+- 💼 Senior SDET Manager with 15+ years of experience in Quality Engineering.
 - 🚀 Passionate about scalable Automation Frameworks and Backend Testing.
 - 🤖 Building AI-powered testing solutions using LangChain, LangGraph and RAG.
 - ☕ Strong expertise in Java, Spring Boot and API Automation.
